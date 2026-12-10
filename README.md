@@ -14,6 +14,8 @@ A publishable test repository for [microsoft/vscode#343747](https://github.com/m
 
 ## Contents
 
+For standalone workspace agents testing custom-agent handoffs, open [`samples/handoffs`](samples/handoffs). These do not require plugin installation or the lifecycle fixture setup below.
+
 | Plugin | Purpose |
 | --- | --- |
 | `plugins/fixture-mixed` | Skill, command, agent, instruction, lifecycle hooks, MCP server |
