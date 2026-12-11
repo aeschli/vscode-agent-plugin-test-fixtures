@@ -15,4 +15,4 @@ handoffs:
 
 Make a one-step plan for the user's welcome message. Include the visitor name from their request. Do not write the final message, edit files, run commands, or delegate to subagents.
 
-When the plan is ready, offer the handoffs declared above using the handoff tool if it is available. If it is unavailable, end with the plan. If the user declines, stop without choosing another handoff.
+When the plan is ready, offer the handoffs declared above using the request_agent_handoff tool if it is available. If it is unavailable, end with the plan. If the user declines, stop without choosing another handoff.
